@@ -1,0 +1,66 @@
+/* General styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to right, #74ebd5, #ACB6E5);
+    color: #333;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background: rgba(0,0,0,0.6);
+    color: white;
+    padding: 15px 0;
+    margin-bottom: 20px;
+}
+
+/* Main content */
+main {
+    padding: 20px;
+}
+
+/* Links & buttons */
+a, button {
+    background: #4CAF50;
+    color: white;
+    padding: 10px 15px;
+    margin: 10px;
+    text-decoration: none;
+    border-radius: 8px;
+    display: inline-block;
+    transition: background 0.3s ease;
+}
+
+a:hover, button:hover {
+    background: #45a049;
+}
+
+/* Forms */
+input[type="text"], input[type="radio"] {
+    margin: 10px;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+/* Container */
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 60%;
+    margin: auto;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Correct / Wrong messages */
+.correct {
+    color: green;
+    font-weight: bold;
+}
+.wrong {
+    color: red;
+    font-weight: bold;
+}

@@ -1,0 +1,9 @@
+<h2>Hello, {{ session.username }}!</h2>
+<p>Points: {{ user.points }} | Level: {{ user.level }}</p>
+<a href="/quiz/1">Start Quiz</a>
+{% extends "base.html" %}
+{% block content %}
+<h2>Hello, {{ session.username }}!</h2>
+<p>⭐ Points: {{ user.points }} | 🎯 Level: {{ user.level }}</p>
+<a href="/quiz/1">Start Quiz</a>
+{% endblock %}

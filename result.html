@@ -1,0 +1,21 @@
+{% if correct %}
+<h2>✅ Correct!</h2>
+<p>You earned 10 points.</p>
+{% else %}
+<h2>❌ Wrong Answer</h2>
+<p>Correct answer: {{ quiz.answer }}</p>
+{% endif %}
+<p>Your total points: {{ user.points }} | Level: {{ user.level }}</p>
+<a href="/dashboard">Back to Dashboard</a>
+{% extends "base.html" %}
+{% block content %}
+{% if correct %}
+<h2 class="correct">✅ Correct!</h2>
+<p>You earned 10 points.</p>
+{% else %}
+<h2 class="wrong">❌ Wrong Answer</h2>
+<p>Correct answer: {{ quiz.answer }}</p>
+{% endif %}
+<p>Your total points: {{ user.points }} | Level: {{ user.level }}</p>
+<a href="/dashboard">Back to Dashboard</a>
+{% endblock %}
